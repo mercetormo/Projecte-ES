@@ -1,0 +1,17 @@
+# ESP-IDF
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# VS Code
+.vscode/
+
+# Sistema operatiu
+Thumbs.db
+.DS_Store
+
+# Fitxers temporals
+*.log
+*.tmp
